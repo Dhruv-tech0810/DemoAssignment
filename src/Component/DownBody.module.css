@@ -1,0 +1,20 @@
+.containerBal{
+    height: 50px;
+    width: 50px;
+    background-color: black;
+    color: white;
+    margin-left: 10px;
+    border-radius: 50%;
+}
+.slidetext{
+    padding-top: 11px;
+    color: white;
+    border: none;
+    background-color: transparent;
+}
+.SlideContainer{
+    width: 90%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}

@@ -1,0 +1,282 @@
+[
+  {
+    "name": "Sunshine Residency",
+    "owner": "Amit Shah",
+    "price": 4500000,
+    "location": "Satellite, Ahmedabad",
+    "type": "Residential",
+    "subType": "Apartment"
+  },
+  {
+    "name": "Green Valley Homes",
+    "owner": "Ravi Patel",
+    "price": 5200000,
+    "location": "Vastrapur, Ahmedabad",
+    "type": "Residential",
+    "subType": "Apartment"
+  },
+  {
+    "name": "Skyline Towers",
+    "owner": "Neha Mehta",
+    "price": 7800000,
+    "location": "Bodakdev, Ahmedabad",
+    "type": "Commercial",
+    "subType": "Office"
+  },
+  {
+    "name": "Royal Enclave",
+    "owner": "Kunal Desai",
+    "price": 3900000,
+    "location": "Alkapuri, Vadodara",
+    "type": "Residential",
+    "subType": "Apartment"
+  },
+  {
+    "name": "Elite Business Hub",
+    "owner": "Harsh Jain",
+    "price": 9500000,
+    "location": "Sayajigunj, Vadodara",
+    "type": "Commercial",
+    "subType": "Office"
+  },
+  {
+    "name": "Palm Greens",
+    "owner": "Dhruv Trivedi",
+    "price": 4100000,
+    "location": "Adajan, Surat",
+    "type": "Residential",
+    "subType": "Apartment"
+  },
+  {
+    "name": "Silver Square",
+    "owner": "Nikita Shah",
+    "price": 6700000,
+    "location": "Vesu, Surat",
+    "type": "Commercial",
+    "subType": "Office"
+  },
+  {
+    "name": "Lakeview Apartments",
+    "owner": "Mehul Patel",
+    "price": 4800000,
+    "location": "Anand Nagar, Ahmedabad",
+    "type": "Residential",
+    "subType": "Apartment"
+  },
+  {
+    "name": "City Center Plaza",
+    "owner": "Priya Joshi",
+    "price": 8200000,
+    "location": "Navrangpura, Ahmedabad",
+    "type": "Commercial",
+    "subType": "Office"
+  },
+  {
+    "name": "Shiv Residency",
+    "owner": "Rahul Shah",
+    "price": 3600000,
+    "location": "Manjalpur, Vadodara",
+    "type": "Residential",
+    "subType": "Apartment"
+  },
+  {
+    "name": "Corporate Park",
+    "owner": "Ankit Mehta",
+    "price": 11000000,
+    "location": "Gotri, Vadodara",
+    "type": "Commercial",
+    "subType": "Office"
+  },
+  {
+    "name": "Harmony Homes",
+    "owner": "Sneha Patel",
+    "price": 4200000,
+    "location": "Katargam, Surat",
+    "type": "Residential",
+    "subType": "Apartment"
+  },
+  {
+    "name": "Infinity Tower",
+    "owner": "Vikas Shah",
+    "price": 9900000,
+    "location": "Udhna, Surat",
+    "type": "Commercial",
+    "subType": "Office"
+  },
+  {
+    "name": "Tulip Residency",
+    "owner": "Rakesh Patel",
+    "price": 4700000,
+    "location": "Gota, Ahmedabad",
+    "type": "Residential",
+    "subType": "Apartment"
+  },
+  {
+    "name": "Prime Business Park",
+    "owner": "Alok Desai",
+    "price": 8700000,
+    "location": "SG Highway, Ahmedabad",
+    "type": "Commercial",
+    "subType": "Office"
+  },
+  {
+    "name": "Bluebell Heights",
+    "owner": "Kiran Shah",
+    "price": 3900000,
+    "location": "Waghodia, Vadodara",
+    "type": "Residential",
+    "subType": "Apartment"
+  },
+  {
+    "name": "Metro Plaza",
+    "owner": "Yash Mehta",
+    "price": 7600000,
+    "location": "Fatehgunj, Vadodara",
+    "type": "Commercial",
+    "subType": "Office"
+  },
+  {
+    "name": "Riverfront Homes",
+    "owner": "Nilesh Patel",
+    "price": 5400000,
+    "location": "Paldi, Ahmedabad",
+    "type": "Residential",
+    "subType": "Apartment"
+  },
+  {
+    "name": "Trade Square",
+    "owner": "Deepak Shah",
+    "price": 8800000,
+    "location": "Ellisbridge, Ahmedabad",
+    "type": "Commercial",
+    "subType": "Office"
+  },
+  {
+    "name": "Crystal Residency",
+    "owner": "Ritu Mehta",
+    "price": 3500000,
+    "location": "Amroli, Surat",
+    "type": "Residential",
+    "subType": "Apartment"
+  },
+  {
+    "name": "Business Bay",
+    "owner": "Jignesh Patel",
+    "price": 9100000,
+    "location": "Piplod, Surat",
+    "type": "Commercial",
+    "subType": "Office"
+  },
+  {
+    "name": "Emerald Homes",
+    "owner": "Anjali Shah",
+    "price": 4600000,
+    "location": "Bopal, Ahmedabad",
+    "type": "Residential",
+    "subType": "Apartment"
+  },
+  {
+    "name": "Corporate Square",
+    "owner": "Manish Desai",
+    "price": 10200000,
+    "location": "Prahlad Nagar, Ahmedabad",
+    "type": "Commercial",
+    "subType": "Office"
+  },
+  {
+    "name": "Sunrise Residency",
+    "owner": "Vimal Patel",
+    "price": 4000000,
+    "location": "Nizampura, Vadodara",
+    "type": "Residential",
+    "subType": "Apartment"
+  },
+  {
+    "name": "Global Tower",
+    "owner": "Hiren Shah",
+    "price": 9300000,
+    "location": "Akota, Vadodara",
+    "type": "Commercial",
+    "subType": "Office"
+  },
+  {
+    "name": "Sky Homes",
+    "owner": "Komal Mehta",
+    "price": 5100000,
+    "location": "Vesu, Surat",
+    "type": "Residential",
+    "subType": "Apartment"
+  },
+  {
+    "name": "Elite Offices",
+    "owner": "Rohit Patel",
+    "price": 8900000,
+    "location": "City Light, Surat",
+    "type": "Commercial",
+    "subType": "Office"
+  },
+  {
+    "name": "Green Acres",
+    "owner": "Aakash Shah",
+    "price": 4300000,
+    "location": "Chandkheda, Ahmedabad",
+    "type": "Residential",
+    "subType": "Apartment"
+  },
+  {
+    "name": "Business Hub",
+    "owner": "Parth Desai",
+    "price": 9700000,
+    "location": "Motera, Ahmedabad",
+    "type": "Commercial",
+    "subType": "Office"
+  },
+  {
+    "name": "Lotus Residency",
+    "owner": "Bhavin Patel",
+    "price": 3800000,
+    "location": "Harni, Vadodara",
+    "type": "Residential",
+    "subType": "Apartment"
+  },
+  {
+    "name": "Tech Park",
+    "owner": "Suresh Shah",
+    "price": 10500000,
+    "location": "Karelibaug, Vadodara",
+    "type": "Commercial",
+    "subType": "Office"
+  },
+  {
+    "name": "Garden Homes",
+    "owner": "Payal Mehta",
+    "price": 4400000,
+    "location": "Varachha, Surat",
+    "type": "Residential",
+    "subType": "Apartment"
+  },
+  {
+    "name": "Trade Center",
+    "owner": "Chirag Patel",
+    "price": 9200000,
+    "location": "Ring Road, Surat",
+    "type": "Commercial",
+    "subType": "Office"
+  },
+  {
+    "name": "Hill View Apartments",
+    "owner": "Tejas Shah",
+    "price": 4700000,
+    "location": "Thaltej, Ahmedabad",
+    "type": "Residential",
+    "subType": "Apartment"
+  },
+  {
+    "name": "Platinum Plaza",
+    "owner": "Nirav Desai",
+    "price": 11500000,
+    "location": "SG Highway, Ahmedabad",
+    "type": "Commercial",
+    "subType": "Office"
+  }
+]
