@@ -1,16 +1,56 @@
-# React + Vite
+# 🚀 Demo Assignment (React JSX Project)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This is a React-based project built as part of an assignment. It demonstrates modern frontend development using JSX, component-based architecture, and responsive UI design.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 📌 Features
 
-## React Compiler
+- ⚛️ Built with React (JSX)
+- 📦 Component-based structure
+- 🔄 Dynamic rendering
+- 🎨 Clean and responsive UI
+- ⚡ Fast development setup
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## 🛠️ Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- React (JSX)
+- JavaScript (ES6+)
+- HTML5 & CSS3
+- Node.js & npm
+
+---
+
+## 📁 Project Structure
+DemoAssignment/
+├── public/
+├── src/
+│ ├── components/
+│ ├── assets/
+│ ├── App.jsx
+│ ├── main.jsx / index.js
+│ └── styles/
+├── package.json
+├── README.md
+└── .gitignore
+
+
+---
+
+## 🚀 Getting Started
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/Dhruv-tech0810/DemoAssignment.git
+cd DemoAssignment
+
+npm run dev     # if using Vite
+# OR
+npm start       # if using Create React App
+
+
+http://localhost:5173   # Vite
+http://localhost:3000   # CRA
